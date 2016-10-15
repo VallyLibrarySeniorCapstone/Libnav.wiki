@@ -1,11 +1,15 @@
 Welcome to the ValleyLibraryInteractiveMap wiki!
 
-You can track our process here.
-# Process Blog
+# Welcome to the Valley Library Interactive Map.
 
-# Nathan Healea's Blog Posts
+This app will provide an interactive map to help users navigate the library. They'll be able to find their way to their destination, whether that be the cafe, bathrooms, or study area. The user can also use the app to discover locations around the library to study or hang out based on preferences such as available technology, windows, or whether or not they want to be on a quiet floor.
+
+You can track our process here.
+### Process Blog
+
+### Nathan Healea's Blog Posts
 * [Week 3](https://github.com/NathanHealea/ValleyLibraryInteractiveMap/wiki/(Week-3)-Nathan's-Blog-Post)
 
-# Stephen Krueger Blog Posts
+### Stephen Krueger's Blog Posts
 
-# Matthew Zakrevsky Blog Posts
+### Matthew Zakrevsky's Blog Posts
