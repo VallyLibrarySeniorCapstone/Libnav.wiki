@@ -8,5 +8,6 @@ This app will provide an interactive map to help users navigate the library. The
 * [Week 3](https://github.com/NathanHealea/ValleyLibraryInteractiveMap/wiki/(Week-3)-Nathan's-Blog-Post)
 
 ### Stephen Krueger's Blog Posts
+* [Week 3](https://github.com/NathanHealea/ValleyLibraryInteractiveMap/wiki/(Week-3)-Stephen's-Blog-Post)
 
 ### Matthew Zakrevsky's Blog Posts
