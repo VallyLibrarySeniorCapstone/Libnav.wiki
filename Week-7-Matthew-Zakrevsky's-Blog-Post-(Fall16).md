@@ -1,0 +1,7 @@
+This week we did not meet with Beth and the Library team because of the campus closure for Veterans' Day. IO worked with Stephen and Nathan to get our major requirements split into what technologies we need to research in order to build up our interactive map. These technologies are the bare minimum to build our application. I chose to research map generation, drawing on maps, and frameworks available to us that can go onto the library server. As it currrently stands I am leaning towards using d3.js for modifying the maps and express as a back end frameworks for node.js. I have not decided on what system would be best for map displays but two options are Leaflet from ESRI and the  Kartographer javascript library.
+
+Going forward for the next week I will be finishing up the design document with Stephen so that we are not rushing to have the design document as we get ready for Thanksgiving and finals. We will also meet with Beth to discuss the technologies and how those technologies fit into the design document. With this in mind, the design document is a living document and should we find another technology that does the job better then we will have to consider our other options.
+
+**[Main Page](https://github.com/NathanHealea/ValleyLibraryInteractiveMap)**
+
+**[Back](https://github.com/NathanHealea/ValleyLibraryInteractiveMap/wiki/Fall-2016)**
