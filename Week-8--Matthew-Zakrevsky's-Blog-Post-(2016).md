@@ -3,3 +3,7 @@ This week we met with Beth and the rest of the Library team for our weekly meeti
 Stephen, Nathan and I, also met to discuss what we need to work on for the Design document coming up next week. We found that we need to rework one of our technologies and focus on what searching functionality that we can work on so that it will be able to cover all information and spaces that we create. This is an important piece of functionality and it would be best to make use that it is included in our design.
 
 Going forward, this week will be used to work on the design document while also getting ready to begin recording the progress report. I will need to make sure that the sections are done before the weekend because if I don't the extra homework and work that piles up during Thanksgiving will be the death of me. This will lead us into dead week and the final documents will be due in a short amount of time, so making sure everything is done early will be very important.
+
+**[Main Page](https://github.com/NathanHealea/ValleyLibraryInteractiveMap)**
+
+**[Back](https://github.com/NathanHealea/ValleyLibraryInteractiveMap/wiki/Fall-2016)**
