@@ -1,0 +1,5 @@
+This week was a Thanksgiving. Not a lot got done. We did not meet with our client. We have our Design Document planned but I have not started the writing though I have an outline started.
+
+We have received feed back for the tech review. The results were positive though we as a group need to do a better job of making sure that our documents are being proof read and that we communicate on the project. There are minor changes to be made that will have to be reflected in the tech document, such as focusing on a the important search requirement that we found during a meeting with our client.
+
+Going forward we have the Design Document and our progress report for the end of the term. We plan to have the design document written early this week so that we can work on the progress report and have the progress report done before finals week. The hardest part will be the sound overlay for a recorded slide deck made in power point. Our goal is to have this done as soon as possible so that we have enough time to study for finals.
