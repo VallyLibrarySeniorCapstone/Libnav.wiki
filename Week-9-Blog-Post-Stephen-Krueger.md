@@ -1,0 +1,5 @@
+Due to the holiday weekend, we did not spend a whole lot of time on the project. We met earlier in the week and talked about each of our parts to make sure that we could all write 90% of our design doc sections and that there wouldn't be any major disagreements on implementations. We didn't meet with our client this week either.
+
+We will be working on getting our design document completed by Wednesday. That will give us a whole day to proofread before we get the document signed on Friday. The weekend will be spent doing the presentation. We all want to get this done with soon as possible so that we have time to study for finals. 
+
+We also received our tech reviews. I need to spend a little more time proofreading (it was mostly small stuff though, like capitialization on Javascript.) I didn't specifically list quantitative criteria either, which I can go back and do at some point between the design doc and the end of the term.    
