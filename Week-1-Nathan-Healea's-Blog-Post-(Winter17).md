@@ -1,0 +1,7 @@
+## Development Progress
+Development on Libnav has officials began. The week before the term started I developed our Intel NUC that the project will be hosted, developed, and demo on. This was then passed off to Kevin who is putting it on the school network for us. During week 1 we setup our code base using the Node ExpressJS framework. At first we started with a open source project setup that included some of the modules we plan to use already configured. But after diving in to the code we notices there was a bunch unnecessary code so we decided to start a fresh project. 
+
+Also doing the week I got started building the layout for the front-end of the project. I started withe office Oregon State University Pine layout, but much refactoring had to be done to update the given HTML structure to bootstrap standard HTML structure. I also was able to get the Bootstrap SB Admin layout applied for the dashboard of the project. I applied the same CSS to make the transition from front-end to dashboard seamless.
+
+## Weekly Meeting
+During the teams weekly meeting with our client we informed them of the progress we have made and how we plan to progress thought out the term. The team also decided to try only meeting every other week since weekly turn arounds might not be feasible. 
