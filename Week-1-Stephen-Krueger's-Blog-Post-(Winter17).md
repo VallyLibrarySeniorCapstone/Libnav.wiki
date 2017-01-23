@@ -1,0 +1,3 @@
+I was working over the break so not a ton got done. We did communicate and discuss the project, however. I took the time to start working on the database element of the project. I created sql statements to create all the tables that we will need in the near future. At first, they weren't up to standard and required a few changes that Nathan pointed out. I know Nathan did a lot of work on getting the NUC up and running as well but is still having some trouble with it.  
+
+I wasn't able to make it back to Corvallis until after the first week and so I missed the first meeting. Nathan gave me a call to make sure I was all caught up. 
