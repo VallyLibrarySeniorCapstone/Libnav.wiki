@@ -1,0 +1,5 @@
+During week two the group met twice to work on the project. The first day we met to discuss where we're at and also made a basic gnatt type chart to keep track of our progress and where we went to be with the project, when. The second time we met up we did a bit of paired programming, and we're able to get a major function, clicking on the map and recording the positions up and working. There are still some kinks to work out but we're making progress! 
+
+I got my local copy up and running and ironed out some issues I was having. I also started working on getting the navigation going. I added the shortest path algorithm library to the project and discussed with the group how we are going to implement the navigation. 
+
+There is no meeting with the client this week. Next week I will be working on getting the navigation/shortest path algorithm to find the shortest path between to points and hopefully get the display working as well. 
