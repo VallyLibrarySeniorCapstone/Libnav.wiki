@@ -1,0 +1,5 @@
+## Development Progress
+Development was slow this week. I had a head cold that took me out for a couple of days but some work was still accomplished. This week I took another look at the NUC even though we cannot access it by its web address, I updated the project on the NUC, created user for the database, added, implemented our current database scheme, wired up the project to the database, and tested it. I have plans to meet with Kevin Tuesday, if he can, to finally solve this issue. Also over the week I helped more with the discussion with the map design and confirming if it would be compatible with our system. 
+
+## Weekly Team Meeting
+Weekly meeting keep going well with our clients. We demo getting information back from the database, and talked about some of the issues we are having. They are please to see what we have so far, and understanding with changes we have made in order to get some of the features to work.
