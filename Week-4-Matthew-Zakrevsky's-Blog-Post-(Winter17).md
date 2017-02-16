@@ -1,0 +1,5 @@
+This was the first week of midterms for me and as a result I was not able to complete much as I would have liked to. I have begun work to refactor the code that I have so that it will work better with the other sections of the code base. By doing this it should make it easier to interface with the database. We also worked with the NUC so that we could have a running application on the system but unfortunately we are unable to connect to the application through a remote host. 
+
+We met with our clients this week. We discussed the new maps that had been produced and how colors should be used on for the base layers. We demoed basic navigation and a cleaned up version of the drawing scheme. Additionally there was discussion of using different sized maps that would be scaled to fit on phones, tablets, and computers repetitively.
+
+Going forward for this next week I plan on working on getting shapes from the database. This will give us a good insight on how to load new shapes from the database and if the database will need to be refactored to use new shape data. 
