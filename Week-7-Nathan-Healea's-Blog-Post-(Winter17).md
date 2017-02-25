@@ -1,0 +1,2 @@
+## Development Progress
+Huge break though in the project this week. Over the week I worked on retrieving data from the database and filling the sidebar with that information, separating out know location by floor and appending it to the appropriate nested navigation. Along with the side bar Iv started to add now button the form layout to incorporate the Shape Drawing and the Navigation entry points. Which lead me to our big development. We are not able to create a new location, save it to the database, retrieved it from the database and draw it on the home page.
