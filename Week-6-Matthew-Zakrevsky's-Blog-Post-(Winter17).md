@@ -1,0 +1,1 @@
+This week was used to write and crete our progress report for the term. There was little development done by any member of the team. This was further compounded by my trip to Reno for my brother's wedding.
