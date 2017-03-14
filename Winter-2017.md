@@ -68,8 +68,16 @@ Week 8
 
 Week 9
 
+&nbsp; **[Matthew Zakrevsky's Post](https://github.com/NathanHealea/ValleyLibraryInteractiveMap/wiki/Week-9-Matthew-Zakrevsky's-Blog-Post-(Winter17))**
+
 &nbsp; **[Nathan Healea's Post](https://github.com/NathanHealea/ValleyLibraryInteractiveMap/wiki/Week-9-Nathan-Healea's-Blog-Post-(Winter17))**
+
+&nbsp; **[Stephen Krueger's Post](https://github.com/NathanHealea/ValleyLibraryInteractiveMap/wiki/Week-9-Stephen-Krueger's-Blog-Post-(Winter17))**
 
 Week 10
 
+&nbsp; **[Matthew Zakrevsky's Post](https://github.com/NathanHealea/ValleyLibraryInteractiveMap/wiki/Week-10-Matthew-Zakrevsky's-Blog-Post-(Winter17))** 
+
 &nbsp; **[Nathan Healea's Post](https://github.com/NathanHealea/ValleyLibraryInteractiveMap/wiki/Week-10-Nathan-Healea's-Blog-Post-(Winter17))**
+
+&nbsp; **[Stephen Krueger's Post](https://github.com/NathanHealea/ValleyLibraryInteractiveMap/wiki/Week-10-Stephen-Krueger's-Blog-Post-(Winter17))**
