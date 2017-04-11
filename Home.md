@@ -6,3 +6,5 @@ This app will provide an interactive map to help users navigate the library. The
 **[Fall 2016](https://github.com/NathanHealea/ValleyLibraryInteractiveMap/wiki/Fall-2016)**
 
 **[Winter 2017](https://github.com/VallyLibrarySeniorCapstone/Libnav/wiki/Winter-2017)**
+
+**[Spring 2017](https://github.com/VallyLibrarySeniorCapstone/Libnav/wiki/Spring-2017)**
