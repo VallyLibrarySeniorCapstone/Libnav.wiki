@@ -1,8 +1,8 @@
 ## Development Progress
-# Spring Break
+### Spring Break
 Over Spring break I was able to accomplish a lot. After fighting with the NUC last term CAS was not implemented. Over the break I got into contact Oregon State Network (OSN) to get our application authorized to connect to CAS. After talking to OSN I found out our application url was change to something different. Once DNS issue got resolved, the application was setup to use CAS to the point where CAS sent us a session state. One the session state is checked against our database an user will be authenticated to log in to the Librarian Administration Dashboard. 
 
 This lead to the development of the User Permission form where a user's first, last, and ONID can be enter into a form and saved to the database. Once the user as been saved a table on the bottom of the page will be updated to reflect user that has been entered into the database. From this table a user can also be delete on spot. 
 
-# Week 1
+### Week 1
 Over week one minor fixes were made to CAS to get it fully functional with out errors. Also the a refactor of the Tooltips took place. In order to get the Tooltips to work with the navigation they had to be completely rewritten user Jquery html instead of D3. This made it much easier to manipulate the ToolTips. From there I was able to integrate the start and end button from the ToolTips and to get the navigation working. Some functionality and bug will been to be fix, but is usable at this time.  
