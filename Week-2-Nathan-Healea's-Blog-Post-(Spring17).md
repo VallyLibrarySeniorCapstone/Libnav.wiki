@@ -1,0 +1,6 @@
+## Development
+Of the pass week I worked on refactoring the Tooltips. The way they where first created utilized D3 to create HTML dom elements. The was causing a problem with styling do to interagency on D3. One I had study how the tooltip were being created I noticed they where just being appended to the Body tag as div elements. So after that discovery I refactored the Tooltip into a function that accepted a location element, and created the tooltip using Jquery which was much easier to work with. 
+
+Once the tooltip were styled and refactored. I implemented the start and end buttons so that a user can navigation from one location to another. When a start or end button is pushed is saves the location information and displays the name in the sidebar so the user can see were they have selected. 
+
+The last thing I stated working on was developing the updating and deleting of location that are in the system. Getting the delete to work was a big problem was as simple to implement. The update of location is causing some problems because of the way we are saving locations, tags, and attributes are saved in different databases. This causes problem with the system load and redundancy when trying to update tags and attributes. So over this week we are refactoring the project to but tags, and attributes into the same database table as locations. 
