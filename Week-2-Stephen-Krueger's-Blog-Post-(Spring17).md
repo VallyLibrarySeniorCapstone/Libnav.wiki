@@ -1,0 +1,3 @@
+This week I continued my progress for making the navigation page more functional. I updated the graph so now you can switch between all 6 floors and save a grid specifically for that floor. This still needs to be implemented on the front page. I also worked on refactoring the navigation js to make it more easily readable.
+
+I'm currently trying to get all of the entry point for each room showing up on the backend page so that you can make sure that all your points are navigable. This is going ok but I've taken on a bunch of other work this week so it's going slowly. 
