@@ -1,0 +1,5 @@
+This last week I have been working on refactoring my code and doing bug fixes. The majority of the time has been spent working with the search function in order to make sure that thesearh function is returning the correct degree of accuracy that is necessary to get correct result. The refactor broke the search functionality and I had to fix it. We have the code freeze coming down and we about a week to get everything where it needs to be. 
+
+We met with our clients Friday and received information about what could be added as we get closer to expo. This was before we received word about the code freeze. We have gotten in contact with our client and we are going to have a meeting to show our final version of the project before expo this coming Friday.
+
+This last week before the code freeze is going to be the last week of bug fixes and we will be loading the final version of our code to the NUC and will leave that until expo and will demo the version on the NUC at expo. 
