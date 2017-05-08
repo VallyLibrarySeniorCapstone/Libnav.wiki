@@ -1,0 +1,5 @@
+This week we worked to merge our coder together and finish cleaning up our code for the code freeze. This included merging all the pieces together and find any "show stopping" bugs that might have cropped up as we were merging. Overall there was not a whole lot to do. I worked with Nathan to finish the click to select function but there was an issue of it only working 50% of the time
+
+We met with our clients this week to go over the project as our last real development iteration for the term before expo as from this week on we are going to be working on minor fixes. Overall the client is happy with the progress and with the code freeze some of the minor bugs are going to be overlooked.
+
+Going forward we are going to fix any of the small bugs that are left as what we have left to do before expo is very minimal.
