@@ -1,0 +1,2 @@
+## Development
+No much development happened this week. Small fixes were made for the Expo that happened. Durning the week leading up to expo I created a demo real for displaying our project, along with making sure that my localhost was up to date, and at expo I set up some iPads to help with demonstrating. 
