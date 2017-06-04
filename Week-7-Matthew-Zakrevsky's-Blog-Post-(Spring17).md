@@ -1,0 +1,1 @@
+This was the week of expo. The progress report is done and submitted and expo has passed. Overall everything went well. We demoed to our clients and the NUC was able to handle the network traffic no problem. The program also worked well with the iPads and any mobile devices that we connected with.
