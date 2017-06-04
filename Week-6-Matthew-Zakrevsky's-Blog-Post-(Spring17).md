@@ -1,0 +1,1 @@
+We are 1 week from expo. We are finalizing any bugs that have not been completed. There has not been a whole lot to do this week other than the progress report with the videos and progress documentation. 
