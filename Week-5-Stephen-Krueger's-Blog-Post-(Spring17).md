@@ -1,0 +1,3 @@
+I made some pretty huge updates this week. I spent a lot of time just playing with the UI and tweaking some things so that the user flow was more intuitive. I updated the navigation line to mirror google map's walking line and it looks much better. I also added staring and ending pins for the navigation line to give it a more polished feel and improve the user experience. 
+
+I then tweaked the navigation form on the sidebar to be at the top on a bigger screen and above the map when accessing the map from a phone. I also changed the tool tips to automatically close if a user chooses to navigate there. That was done primarily to eliminate an extra click and the experience is definitely smoother. 
