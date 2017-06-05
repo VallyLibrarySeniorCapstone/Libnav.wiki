@@ -1,0 +1,1 @@
+I added Nathan's updated icons to the navigation line. Spent most of the week just working on the reports. Bug fixes are in and after getting together a few times to test we're pretty excited to demo our project at expo. 
