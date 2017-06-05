@@ -1,0 +1,1 @@
+We got together to test one last time and ran over our demo. Wanted to make sure the NUC wasn't going to break on us and set up the localhost to have a backup. Everything is ready for expo. 
